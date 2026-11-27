@@ -44,3 +44,5 @@ bin/
 
 /src/test/
 /.idea/
+
+/src/main/java/net/sealing99/numericalCompution/Main.java
